@@ -55,13 +55,14 @@ export default function Footer() {
           <ul className="flex items-center gap-6">
             {[
               { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sanket-padule/' },
-              { label: 'GitHub', href: 'https://github.com' },
+              { label: 'GitHub', href: 'https://github.com/Sanket0911-vish' },
             ].map((s) => (
               <li key={s.label}>
                 <a
                   href={s.href}
                   target="_blank"
                   rel="noreferrer"
+                  aria-label={`${s.label} Profile`}
                   className="group relative font-mono text-sm text-fog transition-colors hover:text-cream"
                 >
                   {s.label}

@@ -15,7 +15,7 @@ export const profile = {
   links: {
     linkedin: 'https://www.linkedin.com/in/sanket-padule/',
     email: 'spadule8009@gmail.com',
-    github: 'https://github.com',
+    github: 'https://github.com/Sanket0911-vish',
   },
 
   stats: [
