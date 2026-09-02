@@ -6,6 +6,7 @@
 // ------------------------------------------------------------------
 import { useEffect, useState } from 'react'
 import MobileMenu from './MobileMenu'
+import ResumeButton from '../ui/ResumeButton'
 
 const navLinks = [
   { label: 'About', href: '#about' },
@@ -62,12 +63,15 @@ export default function Navbar() {
         </ul>
 
         {/* Desktop CTA */}
-        <a
-          href="#contact"
-          className="hidden rounded-full border border-accent/40 px-5 py-2 font-mono text-sm text-accent transition-colors duration-300 hover:bg-accent hover:text-ink lg:inline-block"
-        >
-          Let's talk
-        </a>
+        <div className="hidden items-center gap-3 lg:flex">
+          <ResumeButton variant="view" />
+          <a
+            href="#contact"
+            className="rounded-full border border-accent/40 px-5 py-2 font-mono text-sm text-accent transition-colors duration-300 hover:bg-accent hover:text-ink"
+          >
+            Let's talk
+          </a>
+        </div>
 
         {/* Mobile hamburger */}
         <button

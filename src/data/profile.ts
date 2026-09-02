@@ -7,10 +7,10 @@ export const profile = {
   firstName: 'Sanket',
   role: 'QA Engineer · AI Testing Specialist',
   tagline:
-    'QA Engineer building trust through rigorous manual testing, API & security checks, and AI/LLM validation — so every release ships cleaner.',
+    '1+ year experience delivering zero critical bug escapes, with expertise in Selenium, API Testing, Security Testing, and AI/LLM validation.',
   location: 'Pune, India',
   email: 'spadule8009@gmail.com',
-  availability: 'Open to QA & AI Testing roles',
+  availability: 'Open to opportunities',
 
   links: {
     linkedin: 'https://www.linkedin.com/in/sanket-padule/',

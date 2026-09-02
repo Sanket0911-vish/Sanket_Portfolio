@@ -12,6 +12,7 @@ import { gsap } from '../../lib/gsap'
 import { profile } from '../../data/profile'
 import { useParallax } from '../../hooks/useParallax'
 import Button from '../ui/Button'
+import { ResumeButtons } from '../ui/ResumeButton'
 import ScrollHint from '../ui/ScrollHint'
 
 interface HeroProps {
@@ -151,6 +152,9 @@ export default function Hero({ started }: HeroProps) {
             </p>
 
             <div className="hero-cta mt-10 flex flex-wrap items-center gap-4">
+              <ResumeButtons />
+            </div>
+            <div className="mt-4 flex flex-wrap items-center gap-4">
               <Button href="#work" data-cursor-label="View">View test wins</Button>
               <Button href="#contact" variant="ghost" data-cursor-label="Hire">Hire me</Button>
             </div>
