@@ -15,7 +15,8 @@ interface ResumeButtonProps {
   className?: string
 }
 
-const RESUME_URL = '/Sanket_Padule_Resume.pdf'
+const RESUME_FILE_NAME = 'Sanket_Padule_QA_Resume.pdf'
+const RESUME_URL = `/${RESUME_FILE_NAME}`
 
 export default function ResumeButton({
   variant = 'view',
@@ -66,9 +67,11 @@ export default function ResumeButton({
   return (
     <a
       href={RESUME_URL}
-      target="_blank"
+      target={isDownload ? undefined : '_blank'}
       rel="noopener noreferrer"
-      download={isDownload ? RESUME_URL : undefined}
+      referrerPolicy="no-referrer"
+      type="application/pdf"
+      download={isDownload ? RESUME_FILE_NAME : undefined}
       aria-label={isDownload ? 'Download Resume' : 'View Resume'}
       className={`${base} ${style} ${className}`}
     >

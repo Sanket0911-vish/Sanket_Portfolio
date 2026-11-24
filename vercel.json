@@ -1,0 +1,21 @@
+{
+  "headers": [
+    {
+      "source": "/Sanket_Padule_QA_Resume.pdf",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ]
+}
