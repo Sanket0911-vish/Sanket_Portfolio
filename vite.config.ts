@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 
-const RESUME_PATH = '/Sanket_Padule_QA_Resume.pdf'
+const RESUME_PATH = '/Sanket_Padule_Resume_2026.pdf'
 
 const resumeHeaders = {
   'Content-Security-Policy': 'sandbox',

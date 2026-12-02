@@ -39,8 +39,8 @@ export default function About() {
               detective, part engineer, part professional skeptic.
             </p>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-fog">
-              With 1+ year of experience in manual testing, Selenium basics,
-              API testing, and security testing, I've built a reputation for
+              With 1.5+ years of experience in manual testing across web,
+              mobile, and desktop apps, API testing, and security testing, I've built a reputation for
               finding critical bugs and validating AI agent outputs. My focus
               today is keeping LLM-powered products honest — designing prompt
               tests, detecting hallucinations, and verifying model answers
@@ -64,7 +64,7 @@ export default function About() {
                 {[
                   ['Role', profile.role],
                   ['Base', profile.location],
-                  ['Experience', '1+ year · QA & AI'],
+                  ['Experience', '1.5+ years · QA & AI'],
                   ['Currently', 'Open to QA & AI roles'],
                 ].map(([k, v]) => (
                   <li

@@ -107,7 +107,7 @@ export default function Journey() {
           eyebrow="Journey"
           title={
             <>
-              One year,
+              1.5 years,
               <br />
               <span className="text-gradient">told as a story.</span>
             </>

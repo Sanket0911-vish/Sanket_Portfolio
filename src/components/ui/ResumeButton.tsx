@@ -15,7 +15,7 @@ interface ResumeButtonProps {
   className?: string
 }
 
-const RESUME_FILE_NAME = 'Sanket_Padule_QA_Resume.pdf'
+const RESUME_FILE_NAME = 'Sanket_Padule_Resume_2026.pdf'
 const RESUME_URL = `/${RESUME_FILE_NAME}`
 
 export default function ResumeButton({
